@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="120" height="15" tilewidth="64" tileheight="64" infinite="0" nextlayerid="15" nextobjectid="1531">
+ <tileset firstgid="1" source="../tilesets/outside.tsx"/>
+ <tileset firstgid="49" source="../tilesets/items.tsx"/>
+ <tileset firstgid="54" source="../tilesets/inside.tsx"/>
+ <tileset firstgid="150" source="../tilesets/extra.tsx"/>
+ <tileset firstgid="216" source="../tilesets/objects.tsx"/>
+ <tileset firstgid="247" source="../tilesets/platforms.tsx"/>
+ <tileset firstgid="255" source="../tilesets/enemies.tsx"/>
+ <tileset firstgid="255" source="../tilesets/grass.tsx"/>
+ <layer id="1" name="Terrain" width="120" height="15">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,2,2,2,2,2,2,2,2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,55,56,
+0,0,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67,0,0,0,
+0,0,0,0,0,0,0,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,66,0,67,67,67,67,67,67,67,0,0,0,0,67,0,67,0,67,0,
+40,0,0,0,0,0,0,0,0,0,0,0,40,0,0,0,0,0,0,40,0,40,0,40,0,40,0,40,0,40,0,40,0,0,0,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0,0,0,0,40,0,0,0,0,40,0,0,0,0,40,0,0,0,0,0,66,0,0,0,67,0,0,0,67,0,67,0,67,67,0,0,0,67,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,37,38,38,38,0,38,38,0,38,38,38,0,38,38,38,38,0,38,0,38,38,38,38,0,0,0,38,38,38,38,38,0,0,0,0,39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,0,66,67,67,0,67,0,67,0,67,0,67,0,0,67,0,67,67,67,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,67,0,67,0,67,67,0,67,0,0,0,67,0,
+1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,0,
+0,0,0,0,0,0,0,0,0,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,150,151,152,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,150,151,152,151,152,0,150,151,0,0,152,0,150,150,150,151,150,150,150,0,0,0,0,0,0,0,0,0,150,150,151,152,0,0,0,0,0,0,0,0,0,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,155,156,156,0,156,156,156,156,156,156,156,156,156,0,156,0,156,156,0,156,0,156,0,156,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,150,151,152,0,0,0,0,151,152,150,151,0,152,0,150,151,152,150,150,0,0,0,150,151,152,152,152,0,0,152,150,151,152,0,0,0,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,150,0,0,0,0,0,0,150,0,0,0,150,0,0,152,0,0,0,0,0,0,0,151,152,150,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,150,151,152,0,150,151,152,0,0,0,0,0,0,0,0,155,0,156,156,0,0,156,0,156,156,156,0,0,156,0,0,0,0,156,156,156,156,156,0,157,0,155,156,157,0,0,0,0,0,155,156,157,0,0,0,0,0,0,155,156,157,0,0,0,0,0,0,0,155,156,157,0,0,
+0,150,151,152,150,151,152,152,152,150,150,0,0,0,151,152,150,151,150,151,152,150,151,152,152,150,151,152,152,152,150,151,152,152,151,152,152,152,152,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,155,156,157,0,0,0,0,0,155,156,157,0,0,0,0,0,0,0,155,156,157,0,0,0,0,0,0,179,
+0,0,0,0,0,0,0,0,0,0,0,150,151,152,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,150,151,152,0,155,156,0,156,156,156,156,156,156,0,156,156,156,156,156,156,156,156,156,156,156,156,156,0,157,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup draworder="index" id="4" name="Objects">
+  <object id="93" name="door" gid="243" x="62.9938" y="575.251" width="82" height="98"/>
+  <object id="65" name="saw" x="64" y="576" width="64" height="64">
+   <properties>
+    <property name="speed" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="96" name="player" gid="244" x="0" y="192" width="37" height="52"/>
+  <object id="116" name="pic" gid="226" x="7616.87" y="961.55" width="64" height="64"/>
+  <object id="390" name="fake" gid="38" x="4543.96" y="320" width="64" height="64"/>
+  <object id="391" name="fake" gid="38" x="4608" y="320" width="64" height="64"/>
+  <object id="392" name="fake" gid="38" x="4672" y="320" width="64" height="64"/>
+  <object id="393" name="fake" gid="38" x="4736" y="320" width="64" height="64"/>
+  <object id="394" name="fake" gid="38" x="4160" y="320" width="64" height="64"/>
+  <object id="395" name="fake" gid="38" x="4096" y="320" width="64" height="64"/>
+  <object id="396" name="fake" gid="38" x="4032" y="320" width="64" height="64"/>
+  <object id="397" name="fake" gid="38" x="3584" y="320" width="64" height="64"/>
+  <object id="398" name="fake" gid="38" x="3712" y="320" width="64" height="64"/>
+  <object id="399" name="fake" gid="38" x="3264" y="320" width="64" height="64"/>
+  <object id="400" name="fake" gid="38" x="3008" y="320" width="64" height="64"/>
+  <object id="401" name="fake" gid="38" x="2816" y="320" width="64" height="64"/>
+  <object id="415" name="fake" gid="67" x="6528" y="128" width="64" height="64"/>
+  <object id="416" name="fake" gid="67" x="6592" y="128" width="64" height="64"/>
+  <object id="417" name="fake" gid="67" x="6656" y="128" width="64" height="64"/>
+  <object id="418" name="fake" gid="67" x="6720" y="128" width="64" height="64"/>
+  <object id="419" name="fake" gid="67" x="6784" y="128" width="64" height="64"/>
+  <object id="420" name="fake" gid="67" x="6848" y="128" width="64" height="64"/>
+  <object id="421" name="fake" gid="67" x="6912" y="128" width="64" height="64"/>
+  <object id="422" name="fake" gid="67" x="6976" y="128" width="64" height="64"/>
+  <object id="423" name="fake" gid="67" x="7040" y="128" width="64" height="64"/>
+  <object id="424" name="fake" gid="67" x="7168" y="128" width="64" height="64"/>
+  <object id="425" name="fake" gid="67" x="7232" y="128" width="64" height="64"/>
+  <object id="426" name="fake" gid="67" x="7296" y="128" width="64" height="64"/>
+  <object id="427" name="fake" gid="67" x="7360" y="128" width="64" height="64"/>
+  <object id="428" name="fake" gid="67" x="7488" y="128" width="64" height="64"/>
+  <object id="429" name="fake" gid="67" x="7552" y="128" width="64" height="64"/>
+  <object id="431" name="fake" gid="67" x="7488" y="192" width="64" height="64"/>
+  <object id="432" name="fake" gid="67" x="7488" y="256" width="64" height="64"/>
+  <object id="433" name="fake" gid="67" x="7424" y="256" width="64" height="64"/>
+  <object id="434" name="fake" gid="67" x="7360" y="256" width="64" height="64"/>
+  <object id="435" name="fake" gid="67" x="7360" y="192" width="64" height="64"/>
+  <object id="436" name="fake" gid="67" x="7360" y="320" width="64" height="64"/>
+  <object id="437" name="fake" gid="67" x="7360" y="384" width="64" height="64"/>
+  <object id="438" name="fake" gid="67" x="7424" y="384" width="64" height="64"/>
+  <object id="439" name="fake" gid="67" x="7488" y="384" width="64" height="64"/>
+  <object id="440" name="fake" gid="67" x="7232" y="384" width="64" height="64"/>
+  <object id="441" name="fake" gid="67" x="7232" y="320" width="64" height="64"/>
+  <object id="442" name="fake" gid="67" x="7168" y="320" width="64" height="64"/>
+  <object id="443" name="fake" gid="67" x="7168" y="256" width="64" height="64"/>
+  <object id="444" name="fake" gid="67" x="7232" y="192" width="64" height="64"/>
+  <object id="445" name="fake" gid="67" x="7104" y="128" width="64" height="64"/>
+  <object id="446" name="fake" gid="67" x="7040" y="192" width="64" height="64"/>
+  <object id="447" name="fake" gid="67" x="7040" y="256" width="64" height="64"/>
+  <object id="448" name="fake" gid="67" x="7040" y="320" width="64" height="64"/>
+  <object id="449" name="fake" gid="67" x="7040" y="384" width="64" height="64"/>
+  <object id="450" name="fake" gid="67" x="6912" y="384" width="64" height="64"/>
+  <object id="451" name="fake" gid="67" x="6912" y="320" width="64" height="64"/>
+  <object id="452" name="fake" gid="67" x="6912" y="256" width="64" height="64"/>
+  <object id="453" name="fake" gid="67" x="6848" y="256" width="64" height="64"/>
+  <object id="454" name="fake" gid="67" x="6784" y="256" width="64" height="64"/>
+  <object id="455" name="fake" gid="67" x="6784" y="320" width="64" height="64"/>
+  <object id="457" name="fake" gid="67" x="6784" y="384" width="64" height="64"/>
+  <object id="458" name="fake" gid="67" x="6720" y="384" width="64" height="64"/>
+  <object id="459" name="fake" gid="67" x="6656" y="384" width="64" height="64"/>
+  <object id="460" name="fake" gid="67" x="6592" y="384" width="64" height="64"/>
+  <object id="461" name="fake" gid="67" x="6528" y="384" width="64" height="64"/>
+  <object id="462" name="fake" gid="67" x="6656" y="320" width="64" height="64"/>
+  <object id="463" name="fake" gid="67" x="6656" y="256" width="64" height="64"/>
+  <object id="464" name="fake" gid="67" x="6592" y="256" width="64" height="64"/>
+  <object id="465" name="fake" gid="67" x="6528" y="256" width="64" height="64"/>
+  <object id="466" name="fake" gid="67" x="6528" y="192" width="64" height="64"/>
+  <object id="467" name="fake" gid="68" x="7616" y="128" width="64" height="64"/>
+  <object id="468" name="fake" gid="68" x="7616" y="192" width="64" height="64"/>
+  <object id="469" name="fake" gid="68" x="7616" y="256" width="64" height="64"/>
+  <object id="470" name="fake" gid="68" x="7616" y="320" width="64" height="64"/>
+  <object id="471" name="fake" gid="156" x="5376" y="576" width="64" height="64"/>
+  <object id="472" name="fake" gid="156" x="5120" y="576" width="64" height="64"/>
+  <object id="473" name="fake" gid="156" x="4928" y="576" width="64" height="64"/>
+  <object id="474" name="fake" gid="156" x="4160" y="576" width="64" height="64"/>
+  <object id="475" name="pic" gid="156" x="4024" y="696" width="64" height="64"/>
+  <object id="476" name="pic" gid="156" x="4088" y="824" width="64" height="64"/>
+  <object id="477" name="pic" gid="156" x="4536" y="824" width="64" height="64"/>
+  <object id="478" name="fake" gid="156" x="4224" y="704" width="64" height="64"/>
+  <object id="479" name="fake" gid="156" x="4416" y="704" width="64" height="64"/>
+  <object id="480" name="fake" gid="156" x="4672" y="704" width="64" height="64"/>
+  <object id="481" name="fake" gid="156" x="4864" y="704" width="64" height="64"/>
+  <object id="482" name="fake" gid="156" x="4928" y="704" width="64" height="64"/>
+  <object id="483" name="fake" gid="156" x="4992" y="704" width="64" height="64"/>
+  <object id="484" name="pic" gid="156" x="5048" y="696" width="64" height="64"/>
+  <object id="485" name="pic" gid="226" x="1922.79" y="699.553" width="64" height="64"/>
+  <object id="486" name="fake" gid="226" x="3071.72" y="641.043" width="64" height="64"/>
+  <object id="487" name="fake" gid="226" x="1279.17" y="513.383" width="64" height="64"/>
+  <object id="488" name="pic" gid="226" x="184" y="504" width="64" height="64"/>
+  <object id="489" name="fake" gid="226" x="255.234" y="702.213" width="64" height="64"/>
+  <object id="490" name="fake" gid="226" x="768.532" y="766.043" width="64" height="64"/>
+  <object id="491" name="pic" gid="226" x="707.362" y="577.213" width="64" height="64"/>
+  <object id="492" name="pic" gid="226" x="1212.68" y="699.553" width="64" height="64"/>
+  <object id="1407" name="pic" gid="226" x="0.524393" y="384" width="64" height="64"/>
+  <object id="1408" name="pic" gid="226" x="64.1924" y="384" width="64" height="64"/>
+  <object id="1409" name="pic" gid="226" x="128.551" y="384" width="64" height="64"/>
+  <object id="1410" name="pic" gid="226" x="192.219" y="384" width="64" height="64"/>
+  <object id="1411" name="pic" gid="226" x="256.922" y="384" width="64" height="64"/>
+  <object id="1412" name="pic" gid="226" x="320.59" y="384" width="64" height="64"/>
+  <object id="1413" name="pic" gid="226" x="384.949" y="384" width="64" height="64"/>
+  <object id="1414" name="pic" gid="226" x="448.617" y="384" width="64" height="64"/>
+  <object id="1415" name="pic" gid="226" x="512.194" y="384" width="64" height="64"/>
+  <object id="1416" name="pic" gid="226" x="575.862" y="384" width="64" height="64"/>
+  <object id="1417" name="pic" gid="226" x="640.221" y="384" width="64" height="64"/>
+  <object id="1418" name="pic" gid="226" x="703.889" y="384" width="64" height="64"/>
+  <object id="1419" name="pic" gid="226" x="768.592" y="384" width="64" height="64"/>
+  <object id="1420" name="pic" gid="226" x="832.26" y="384" width="64" height="64"/>
+  <object id="1421" name="pic" gid="226" x="896.619" y="384" width="64" height="64"/>
+  <object id="1422" name="pic" gid="226" x="960.287" y="384" width="64" height="64"/>
+  <object id="1423" name="pic" gid="226" x="1024.17" y="384" width="64" height="64"/>
+  <object id="1424" name="pic" gid="226" x="1087.84" y="384" width="64" height="64"/>
+  <object id="1425" name="pic" gid="226" x="1152.19" y="384" width="64" height="64"/>
+  <object id="1426" name="pic" gid="226" x="1215.86" y="384" width="64" height="64"/>
+  <object id="1427" name="pic" gid="226" x="1280.56" y="384" width="64" height="64"/>
+  <object id="1428" name="pic" gid="226" x="1344.23" y="384" width="64" height="64"/>
+  <object id="1429" name="pic" gid="226" x="1408.59" y="384" width="64" height="64"/>
+  <object id="1430" name="pic" gid="226" x="1472.26" y="384" width="64" height="64"/>
+  <object id="1431" name="pic" gid="226" x="1535.84" y="384" width="64" height="64"/>
+  <object id="1432" name="pic" gid="226" x="1599.5" y="384" width="64" height="64"/>
+  <object id="1433" name="pic" gid="226" x="1663.86" y="384" width="64" height="64"/>
+  <object id="1434" name="pic" gid="226" x="1727.53" y="384" width="64" height="64"/>
+  <object id="1435" name="pic" gid="226" x="1792.23" y="384" width="64" height="64"/>
+  <object id="1436" name="pic" gid="226" x="1855.9" y="384" width="64" height="64"/>
+  <object id="1437" name="pic" gid="226" x="1920.26" y="384" width="64" height="64"/>
+  <object id="1438" name="pic" gid="226" x="1983.93" y="384" width="64" height="64"/>
+  <object id="1439" name="pic" gid="226" x="2048.21" y="384" width="64" height="64"/>
+  <object id="1440" name="pic" gid="226" x="2111.87" y="384" width="64" height="64"/>
+  <object id="1441" name="pic" gid="226" x="2176.23" y="384" width="64" height="64"/>
+  <object id="1442" name="pic" gid="226" x="2239.9" y="384" width="64" height="64"/>
+  <object id="1443" name="pic" gid="226" x="2304.6" y="384" width="64" height="64"/>
+  <object id="1444" name="pic" gid="226" x="2368.27" y="384" width="64" height="64"/>
+  <object id="1445" name="pic" gid="226" x="2432.63" y="384" width="64" height="64"/>
+  <object id="1446" name="pic" gid="226" x="2496.3" y="384" width="64" height="64"/>
+  <object id="1447" name="pic" gid="226" x="2559.88" y="384" width="64" height="64"/>
+  <object id="1448" name="pic" gid="226" x="2623.54" y="384" width="64" height="64"/>
+  <object id="1449" name="pic" gid="226" x="2687.9" y="384" width="64" height="64"/>
+  <object id="1450" name="pic" gid="226" x="2751.57" y="384" width="64" height="64"/>
+  <object id="1451" name="pic" gid="226" x="2816.27" y="383.425" width="64" height="64"/>
+  <object id="1452" name="pic" gid="226" x="2879.94" y="382.446" width="64" height="64"/>
+  <object id="1453" name="pic" gid="226" x="2944.3" y="383.937" width="64" height="64"/>
+  <object id="1454" name="pic" gid="226" x="3007.97" y="382.958" width="64" height="64"/>
+  <object id="1455" name="pic" gid="226" x="3071.85" y="382.498" width="64" height="64"/>
+  <object id="1456" name="pic" gid="226" x="3135.52" y="381.519" width="64" height="64"/>
+  <object id="1457" name="pic" gid="226" x="3199.87" y="383.01" width="64" height="64"/>
+  <object id="1458" name="pic" gid="226" x="3263.54" y="382.031" width="64" height="64"/>
+  <object id="1459" name="pic" gid="226" x="3328.24" y="381.752" width="64" height="64"/>
+  <object id="1460" name="pic" gid="226" x="3391.91" y="380.773" width="64" height="64"/>
+  <object id="1461" name="pic" gid="226" x="3456.27" y="382.264" width="64" height="64"/>
+  <object id="1462" name="pic" gid="226" x="3519.94" y="381.285" width="64" height="64"/>
+  <object id="1463" name="pic" gid="226" x="3583.52" y="382.603" width="64" height="64"/>
+  <object id="1464" name="pic" gid="226" x="3647.18" y="381.624" width="64" height="64"/>
+  <object id="1465" name="pic" gid="226" x="3711.54" y="383.115" width="64" height="64"/>
+  <object id="1466" name="pic" gid="226" x="3775.21" y="382.136" width="64" height="64"/>
+  <object id="1467" name="pic" gid="226" x="3839.91" y="381.857" width="64" height="64"/>
+  <object id="1468" name="pic" gid="226" x="3903.58" y="380.878" width="64" height="64"/>
+  <object id="1469" name="pic" gid="226" x="3967.94" y="382.369" width="64" height="64"/>
+  <object id="1470" name="pic" gid="226" x="4031.61" y="381.39" width="64" height="64"/>
+  <object id="1471" name="pic" gid="226" x="4094.7" y="383.638" width="64" height="64"/>
+  <object id="1472" name="pic" gid="226" x="4158.37" y="382.659" width="64" height="64"/>
+  <object id="1473" name="pic" gid="226" x="4222.73" y="384.15" width="64" height="64"/>
+  <object id="1474" name="pic" gid="226" x="4286.39" y="383.171" width="64" height="64"/>
+  <object id="1475" name="pic" gid="226" x="4351.1" y="382.892" width="64" height="64"/>
+  <object id="1476" name="pic" gid="226" x="4414.76" y="381.913" width="64" height="64"/>
+  <object id="1477" name="pic" gid="226" x="4479.12" y="383.404" width="64" height="64"/>
+  <object id="1478" name="pic" gid="226" x="4542.79" y="382.425" width="64" height="64"/>
+  <object id="1479" name="pic" gid="226" x="4606.37" y="383.743" width="64" height="64"/>
+  <object id="1480" name="pic" gid="226" x="4670.04" y="382.764" width="64" height="64"/>
+  <object id="1481" name="pic" gid="226" x="4734.4" y="384.255" width="64" height="64"/>
+  <object id="1482" name="pic" gid="226" x="4798.06" y="383.276" width="64" height="64"/>
+  <object id="1483" name="pic" gid="226" x="4862.77" y="382.997" width="64" height="64"/>
+  <object id="1484" name="pic" gid="226" x="4926.43" y="382.018" width="64" height="64"/>
+  <object id="1485" name="pic" gid="226" x="4990.79" y="383.509" width="64" height="64"/>
+  <object id="1486" name="pic" gid="226" x="5054.46" y="382.53" width="64" height="64"/>
+  <object id="1487" name="pic" gid="226" x="5118.34" y="382.07" width="64" height="64"/>
+  <object id="1488" name="pic" gid="226" x="5182.01" y="381.091" width="64" height="64"/>
+  <object id="1489" name="pic" gid="226" x="5246.36" y="382.582" width="64" height="64"/>
+  <object id="1490" name="pic" gid="226" x="5310.03" y="381.603" width="64" height="64"/>
+  <object id="1491" name="pic" gid="226" x="5374.73" y="381.324" width="64" height="64"/>
+  <object id="1492" name="pic" gid="226" x="5438.4" y="380.345" width="64" height="64"/>
+  <object id="1493" name="pic" gid="226" x="5502.76" y="381.836" width="64" height="64"/>
+  <object id="1494" name="pic" gid="226" x="5566.43" y="380.857" width="64" height="64"/>
+  <object id="1495" name="pic" gid="226" x="5630.01" y="382.175" width="64" height="64"/>
+  <object id="1496" name="pic" gid="226" x="5693.67" y="381.196" width="64" height="64"/>
+  <object id="1497" name="pic" gid="226" x="5758.03" y="382.687" width="64" height="64"/>
+  <object id="1498" name="pic" gid="226" x="5821.7" y="381.708" width="64" height="64"/>
+  <object id="1499" name="pic" gid="226" x="5886.4" y="381.429" width="64" height="64"/>
+  <object id="1500" name="pic" gid="226" x="5950.07" y="380.45" width="64" height="64"/>
+  <object id="1501" name="pic" gid="226" x="6014.43" y="381.941" width="64" height="64"/>
+  <object id="1502" name="pic" gid="226" x="6078.1" y="380.962" width="64" height="64"/>
+  <object id="1503" name="pic" gid="226" x="6143.05" y="383.272" width="64" height="64"/>
+  <object id="1504" name="pic" gid="226" x="6207.41" y="384.763" width="64" height="64"/>
+  <object id="1505" name="pic" gid="226" x="6271.08" y="383.784" width="64" height="64"/>
+  <object id="1507" name="pic" gid="226" x="6335.34" y="384.017" width="64" height="64"/>
+  <object id="1508" name="pic" gid="156" x="5432" y="696" width="64" height="64"/>
+  <object id="1509" name="pic" gid="156" x="5432" y="824" width="64" height="64"/>
+  <object id="1510" name="pic" gid="156" x="5240" y="568" width="64" height="64"/>
+  <object id="1511" name="pic" gid="156" x="4792" y="568" width="64" height="64"/>
+  <object id="1512" name="pic" gid="156" x="4728" y="696" width="64" height="64"/>
+  <object id="1513" name="pic" gid="156" x="4280" y="696" width="64" height="64"/>
+  <object id="1514" name="fake" gid="67" x="7168" y="192" width="64" height="64"/>
+  <object id="1515" name="fake" gid="67" x="7232" y="192" width="64" height="64"/>
+  <object id="1516" name="fake" gid="67" x="7104" y="192" width="64" height="64"/>
+  <object id="1517" name="fake" gid="245" x="2778.95" y="256.229" width="64" height="64"/>
+  <object id="1520" name="fake" gid="245" x="3227.89" y="256.572" width="64" height="64"/>
+  <object id="1522" name="fake" gid="246" x="3749.35" y="257.491" width="64" height="64"/>
+  <object id="1523" name="fake" gid="245" x="3995.41" y="257.584" width="64" height="64"/>
+  <object id="1525" name="fake" gid="246" x="3044.71" y="257.685" width="64" height="64"/>
+  <object id="1526" name="fake" gid="152" x="192" y="704" width="64" height="64"/>
+  <object id="1527" name="fake" gid="150" x="64" y="640" width="64" height="64"/>
+  <object id="1529" name="fake" gid="151" x="128" y="640" width="64" height="64"/>
+  <object id="1530" name="fake" gid="151" x="128" y="704" width="64" height="64"/>
+ </objectgroup>
+ <objectgroup id="14" name="Water">
+  <object id="87" name="water" x="0" y="858.327" width="7680" height="192"/>
+  <object id="120" name="pic" gid="226" x="0" y="960" width="64" height="64"/>
+  <object id="143" name="pic" gid="226" x="0" y="960" width="64" height="64"/>
+  <object id="121" name="pic" gid="226" x="64" y="960" width="64" height="64"/>
+  <object id="142" name="pic" gid="226" x="64" y="960" width="64" height="64"/>
+  <object id="122" name="pic" gid="226" x="128" y="960" width="64" height="64"/>
+  <object id="141" name="pic" gid="226" x="128" y="960" width="64" height="64"/>
+  <object id="123" name="pic" gid="226" x="192" y="960" width="64" height="64"/>
+  <object id="140" name="pic" gid="226" x="192" y="960" width="64" height="64"/>
+  <object id="128" name="pic" gid="226" x="256" y="960" width="64" height="64"/>
+  <object id="139" name="pic" gid="226" x="256" y="960" width="64" height="64"/>
+  <object id="144" name="pic" gid="226" x="320" y="960" width="64" height="64"/>
+  <object id="145" name="pic" gid="226" x="384" y="960" width="64" height="64"/>
+  <object id="146" name="pic" gid="226" x="448" y="960" width="64" height="64"/>
+  <object id="147" name="pic" gid="226" x="512" y="960" width="64" height="64"/>
+  <object id="148" name="pic" gid="226" x="576" y="960" width="64" height="64"/>
+  <object id="149" name="pic" gid="226" x="640" y="960" width="64" height="64"/>
+  <object id="150" name="pic" gid="226" x="704" y="960" width="64" height="64"/>
+  <object id="151" name="pic" gid="226" x="768" y="960" width="64" height="64"/>
+  <object id="152" name="pic" gid="226" x="831.996" y="960" width="64" height="64"/>
+  <object id="153" name="pic" gid="226" x="831.996" y="960" width="64" height="64"/>
+  <object id="154" name="pic" gid="226" x="895.996" y="960" width="64" height="64"/>
+  <object id="155" name="pic" gid="226" x="895.996" y="960" width="64" height="64"/>
+  <object id="156" name="pic" gid="226" x="959.996" y="960" width="64" height="64"/>
+  <object id="157" name="pic" gid="226" x="959.996" y="960" width="64" height="64"/>
+  <object id="158" name="pic" gid="226" x="1024" y="960" width="64" height="64"/>
+  <object id="159" name="pic" gid="226" x="1024" y="960" width="64" height="64"/>
+  <object id="160" name="pic" gid="226" x="1088" y="960" width="64" height="64"/>
+  <object id="161" name="pic" gid="226" x="1088" y="960" width="64" height="64"/>
+  <object id="162" name="pic" gid="226" x="1152" y="960" width="64" height="64"/>
+  <object id="163" name="pic" gid="226" x="1216" y="960" width="64" height="64"/>
+  <object id="164" name="pic" gid="226" x="1280" y="960" width="64" height="64"/>
+  <object id="165" name="pic" gid="226" x="1344" y="960" width="64" height="64"/>
+  <object id="166" name="pic" gid="226" x="1408" y="960" width="64" height="64"/>
+  <object id="167" name="pic" gid="226" x="1472" y="960" width="64" height="64"/>
+  <object id="168" name="pic" gid="226" x="1536" y="960" width="64" height="64"/>
+  <object id="169" name="pic" gid="226" x="1600" y="960" width="64" height="64"/>
+  <object id="242" name="pic" gid="226" x="1664.07" y="960" width="64" height="64"/>
+  <object id="243" name="pic" gid="226" x="1664.07" y="960" width="64" height="64"/>
+  <object id="244" name="pic" gid="226" x="1728.07" y="960" width="64" height="64"/>
+  <object id="245" name="pic" gid="226" x="1728.07" y="960" width="64" height="64"/>
+  <object id="246" name="pic" gid="226" x="1792.07" y="960" width="64" height="64"/>
+  <object id="247" name="pic" gid="226" x="1792.07" y="960" width="64" height="64"/>
+  <object id="248" name="pic" gid="226" x="1856.07" y="960" width="64" height="64"/>
+  <object id="249" name="pic" gid="226" x="1856.07" y="960" width="64" height="64"/>
+  <object id="250" name="pic" gid="226" x="1920.07" y="960" width="64" height="64"/>
+  <object id="251" name="pic" gid="226" x="1920.07" y="960" width="64" height="64"/>
+  <object id="252" name="pic" gid="226" x="1984.07" y="960" width="64" height="64"/>
+  <object id="253" name="pic" gid="226" x="2048.07" y="960" width="64" height="64"/>
+  <object id="254" name="pic" gid="226" x="2112.07" y="960" width="64" height="64"/>
+  <object id="255" name="pic" gid="226" x="2176.07" y="960" width="64" height="64"/>
+  <object id="256" name="pic" gid="226" x="2240.07" y="960" width="64" height="64"/>
+  <object id="257" name="pic" gid="226" x="2304.07" y="960" width="64" height="64"/>
+  <object id="262" name="pic" gid="226" x="2560.06" y="960" width="64" height="64"/>
+  <object id="263" name="pic" gid="226" x="2560.06" y="960" width="64" height="64"/>
+  <object id="264" name="pic" gid="226" x="2624.06" y="960" width="64" height="64"/>
+  <object id="265" name="pic" gid="226" x="2624.06" y="960" width="64" height="64"/>
+  <object id="266" name="pic" gid="226" x="2688.07" y="960" width="64" height="64"/>
+  <object id="267" name="pic" gid="226" x="2688.07" y="960" width="64" height="64"/>
+  <object id="268" name="pic" gid="226" x="2752.07" y="960" width="64" height="64"/>
+  <object id="269" name="pic" gid="226" x="2752.07" y="960" width="64" height="64"/>
+  <object id="270" name="pic" gid="226" x="2816.07" y="960" width="64" height="64"/>
+  <object id="271" name="pic" gid="226" x="2880.07" y="960" width="64" height="64"/>
+  <object id="272" name="pic" gid="226" x="2944.07" y="960" width="64" height="64"/>
+  <object id="273" name="pic" gid="226" x="3008.07" y="960" width="64" height="64"/>
+  <object id="274" name="pic" gid="226" x="3072.07" y="960" width="64" height="64"/>
+  <object id="275" name="pic" gid="226" x="3136.07" y="960" width="64" height="64"/>
+  <object id="276" name="pic" gid="226" x="3200.07" y="960" width="64" height="64"/>
+  <object id="277" name="pic" gid="226" x="3264.07" y="960" width="64" height="64"/>
+  <object id="278" name="pic" gid="226" x="3328.03" y="960" width="64" height="64"/>
+  <object id="279" name="pic" gid="226" x="3328.03" y="960" width="64" height="64"/>
+  <object id="280" name="pic" gid="226" x="3392.03" y="960" width="64" height="64"/>
+  <object id="281" name="pic" gid="226" x="3392.03" y="960" width="64" height="64"/>
+  <object id="282" name="pic" gid="226" x="3456.03" y="960" width="64" height="64"/>
+  <object id="283" name="pic" gid="226" x="3456.03" y="960" width="64" height="64"/>
+  <object id="284" name="pic" gid="226" x="3520.03" y="960" width="64" height="64"/>
+  <object id="285" name="pic" gid="226" x="3520.03" y="960" width="64" height="64"/>
+  <object id="286" name="pic" gid="226" x="3584.03" y="960" width="64" height="64"/>
+  <object id="287" name="pic" gid="226" x="3584.03" y="960" width="64" height="64"/>
+  <object id="288" name="pic" gid="226" x="3648.03" y="960" width="64" height="64"/>
+  <object id="289" name="pic" gid="226" x="3712.03" y="960" width="64" height="64"/>
+  <object id="290" name="pic" gid="226" x="3776.03" y="960" width="64" height="64"/>
+  <object id="304" name="pic" gid="226" x="4416.03" y="960" width="64" height="64"/>
+  <object id="305" name="pic" gid="226" x="4416.03" y="960" width="64" height="64"/>
+  <object id="306" name="pic" gid="226" x="4480.03" y="960" width="64" height="64"/>
+  <object id="307" name="pic" gid="226" x="4544.03" y="960" width="64" height="64"/>
+  <object id="308" name="pic" gid="226" x="4608.03" y="960" width="64" height="64"/>
+  <object id="309" name="pic" gid="226" x="4672.03" y="960" width="64" height="64"/>
+  <object id="310" name="pic" gid="226" x="4736.03" y="960" width="64" height="64"/>
+  <object id="311" name="pic" gid="226" x="4800.03" y="960" width="64" height="64"/>
+  <object id="312" name="pic" gid="226" x="4864.03" y="960" width="64" height="64"/>
+  <object id="313" name="pic" gid="226" x="4928.03" y="960" width="64" height="64"/>
+  <object id="314" name="pic" gid="226" x="4992.1" y="960" width="64" height="64"/>
+  <object id="315" name="pic" gid="226" x="4992.1" y="960" width="64" height="64"/>
+  <object id="316" name="pic" gid="226" x="5056.1" y="960" width="64" height="64"/>
+  <object id="317" name="pic" gid="226" x="5056.1" y="960" width="64" height="64"/>
+  <object id="318" name="pic" gid="226" x="5120.1" y="960" width="64" height="64"/>
+  <object id="319" name="pic" gid="226" x="5120.1" y="960" width="64" height="64"/>
+  <object id="320" name="pic" gid="226" x="5184.1" y="960" width="64" height="64"/>
+  <object id="321" name="pic" gid="226" x="5184.1" y="960" width="64" height="64"/>
+  <object id="322" name="pic" gid="226" x="5248.1" y="960" width="64" height="64"/>
+  <object id="323" name="pic" gid="226" x="5248.1" y="960" width="64" height="64"/>
+  <object id="324" name="pic" gid="226" x="5312.1" y="960" width="64" height="64"/>
+  <object id="325" name="pic" gid="226" x="5376.1" y="960" width="64" height="64"/>
+  <object id="326" name="pic" gid="226" x="5440.1" y="960" width="64" height="64"/>
+  <object id="327" name="pic" gid="226" x="5504.1" y="960" width="64" height="64"/>
+  <object id="328" name="pic" gid="226" x="5568.1" y="960" width="64" height="64"/>
+  <object id="329" name="pic" gid="226" x="5632.1" y="960" width="64" height="64"/>
+  <object id="330" name="pic" gid="226" x="5696.1" y="960" width="64" height="64"/>
+  <object id="331" name="pic" gid="226" x="5760.1" y="960" width="64" height="64"/>
+  <object id="332" name="pic" gid="226" x="5824.09" y="960" width="64" height="64"/>
+  <object id="333" name="pic" gid="226" x="5824.09" y="960" width="64" height="64"/>
+  <object id="334" name="pic" gid="226" x="5888.09" y="960" width="64" height="64"/>
+  <object id="335" name="pic" gid="226" x="5888.09" y="960" width="64" height="64"/>
+  <object id="336" name="pic" gid="226" x="5952.09" y="960" width="64" height="64"/>
+  <object id="337" name="pic" gid="226" x="5952.09" y="960" width="64" height="64"/>
+  <object id="338" name="pic" gid="226" x="6016.1" y="960" width="64" height="64"/>
+  <object id="339" name="pic" gid="226" x="6016.1" y="960" width="64" height="64"/>
+  <object id="340" name="pic" gid="226" x="6080.1" y="960" width="64" height="64"/>
+  <object id="341" name="pic" gid="226" x="6080.1" y="960" width="64" height="64"/>
+  <object id="342" name="pic" gid="226" x="6144.1" y="960" width="64" height="64"/>
+  <object id="343" name="pic" gid="226" x="6208.1" y="960" width="64" height="64"/>
+  <object id="344" name="pic" gid="226" x="6272.1" y="960" width="64" height="64"/>
+  <object id="345" name="pic" gid="226" x="6336.1" y="960" width="64" height="64"/>
+  <object id="346" name="pic" gid="226" x="6400.1" y="960" width="64" height="64"/>
+  <object id="347" name="pic" gid="226" x="6464.1" y="960" width="64" height="64"/>
+  <object id="348" name="pic" gid="226" x="6528.1" y="960" width="64" height="64"/>
+  <object id="349" name="pic" gid="226" x="6592.1" y="960" width="64" height="64"/>
+  <object id="350" name="pic" gid="226" x="6656.13" y="960" width="64" height="64"/>
+  <object id="351" name="pic" gid="226" x="6656.13" y="960" width="64" height="64"/>
+  <object id="352" name="pic" gid="226" x="6720.13" y="960" width="64" height="64"/>
+  <object id="353" name="pic" gid="226" x="6784.13" y="960" width="64" height="64"/>
+  <object id="354" name="pic" gid="226" x="6848.13" y="960" width="64" height="64"/>
+  <object id="355" name="pic" gid="226" x="6912.13" y="960" width="64" height="64"/>
+  <object id="356" name="pic" gid="226" x="6976.13" y="960" width="64" height="64"/>
+  <object id="357" name="pic" gid="226" x="7040.13" y="960" width="64" height="64"/>
+  <object id="358" name="pic" gid="226" x="7104.13" y="960" width="64" height="64"/>
+  <object id="359" name="pic" gid="226" x="7168.13" y="960" width="64" height="64"/>
+  <object id="360" name="pic" gid="226" x="7232.12" y="960" width="64" height="64"/>
+  <object id="361" name="pic" gid="226" x="7232.12" y="960" width="64" height="64"/>
+  <object id="362" name="pic" gid="226" x="7296.12" y="960" width="64" height="64"/>
+  <object id="363" name="pic" gid="226" x="7296.12" y="960" width="64" height="64"/>
+  <object id="364" name="pic" gid="226" x="7360.12" y="960" width="64" height="64"/>
+  <object id="365" name="pic" gid="226" x="7360.12" y="960" width="64" height="64"/>
+  <object id="366" name="pic" gid="226" x="7424.13" y="960" width="64" height="64"/>
+  <object id="367" name="pic" gid="226" x="7424.13" y="960" width="64" height="64"/>
+  <object id="368" name="pic" gid="226" x="7488.13" y="960" width="64" height="64"/>
+  <object id="369" name="pic" gid="226" x="7488.13" y="960" width="64" height="64"/>
+  <object id="370" name="pic" gid="226" x="7552.13" y="960" width="64" height="64"/>
+  <object id="523" name="pic" gid="226" x="3840.63" y="957.627" width="64" height="64"/>
+  <object id="524" name="pic" gid="226" x="3840.63" y="957.627" width="64" height="64"/>
+  <object id="525" name="pic" gid="226" x="3904.63" y="957.627" width="64" height="64"/>
+  <object id="526" name="pic" gid="226" x="3968.63" y="957.627" width="64" height="64"/>
+  <object id="527" name="pic" gid="226" x="4032.63" y="957.627" width="64" height="64"/>
+  <object id="528" name="pic" gid="226" x="4096.63" y="957.627" width="64" height="64"/>
+  <object id="529" name="pic" gid="226" x="4160.63" y="957.627" width="64" height="64"/>
+  <object id="530" name="pic" gid="226" x="4224.63" y="957.627" width="64" height="64"/>
+  <object id="531" name="pic" gid="226" x="4288.63" y="957.627" width="64" height="64"/>
+  <object id="532" name="pic" gid="226" x="4352.63" y="957.627" width="64" height="64"/>
+  <object id="679" name="pic" gid="226" x="2364.55" y="959.736" width="64" height="64"/>
+  <object id="680" name="pic" gid="226" x="2364.55" y="959.736" width="64" height="64"/>
+  <object id="681" name="pic" gid="226" x="2428.55" y="959.736" width="64" height="64"/>
+  <object id="682" name="pic" gid="226" x="2428.55" y="959.736" width="64" height="64"/>
+  <object id="683" name="pic" gid="226" x="2492.56" y="959.736" width="64" height="64"/>
+  <object id="684" name="pic" gid="226" x="2492.56" y="959.736" width="64" height="64"/>
+ </objectgroup>
+ <objectgroup id="8" name="Data">
+  <object id="28" name="Data" x="0" y="7.10543e-15" width="64" height="64">
+   <properties>
+    <property name="bg" value="Gray"/>
+    <property name="bottom_limit" type="int" value="200"/>
+    <property name="death_border_bottom" type="int" value="0"/>
+    <property name="horizon_line" type="int" value="600"/>
+    <property name="level_unlock" type="int" value="1"/>
+    <property name="top_limit" type="int" value="100"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="40" height="15" tilewidth="64" tileheight="64" infinite="0" nextlayerid="15" nextobjectid="97">
+ <tileset firstgid="1" source="../tilesets/outside.tsx"/>
+ <tileset firstgid="49" source="../tilesets/items.tsx"/>
+ <tileset firstgid="54" source="../tilesets/inside.tsx"/>
+ <tileset firstgid="150" source="../tilesets/extra.tsx"/>
+ <tileset firstgid="216" source="../tilesets/objects.tsx"/>
+ <tileset firstgid="245" source="../tilesets/platforms.tsx"/>
+ <tileset firstgid="253" source="../tilesets/enemies.tsx"/>
+ <tileset firstgid="253" source="../tilesets/grass.tsx"/>
+ <layer id="1" name="Terrain" width="40" height="15">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,4,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,16,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,28,0,0,0,0,0,0,0,0,28,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,2,2,2,2,2,2,2,2,2,2,2,2,2147483650,2147483650,2147483650,2147483650,2147483649,0,0,0,0,0,0,0,0,0,0,0,0,0,
+37,38,39,39,0,1,2,2,2,2,14,14,14,14,14,14,14,14,14,14,14,14,2147483662,2147483662,2147483662,2147483662,2147483650,2147483650,2147483650,2147483650,2147483649,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,14,14,5,27,0,0,0,0,0,0,0,0,2147483675,2147483653,2147483662,2147483662,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,14,14,15,0,0,0,0,0,0,0,0,0,0,2147483663,2147483662,2147483662,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,14,5,27,0,0,0,0,0,0,0,0,0,0,2147483675,2147483653,2147483662,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,5,27,0,0,0,0,0,0,0,0,0,0,0,0,2147483675,2147483653,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147483663,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,13,14,14,14,14,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147483663,2147483662,2147483662,2147483662,2147483662,2147483661,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup draworder="index" id="4" name="Objects">
+  <object id="93" name="door" gid="243" x="1343" y="447" width="82" height="98"/>
+  <object id="65" name="saw" x="64" y="576" width="64" height="64">
+   <properties>
+    <property name="speed" type="int" value="0"/>
+   </properties>
+  </object>
+  <object id="81" name="crate" gid="218" x="1076.33" y="447.458" width="50" height="36"/>
+  <object id="82" name="crate" gid="218" x="1107.33" y="411.458" width="50" height="36"/>
+  <object id="83" name="barrel" gid="216" x="1112.33" y="447.208" width="46" height="50"/>
+  <object id="95" name="crate" gid="218" x="972" y="446" width="50" height="36"/>
+  <object id="96" name="player" gid="244" x="468.333" y="446" width="37" height="52"/>
+ </objectgroup>
+ <objectgroup id="14" name="Water">
+  <object id="87" name="water" x="-1.21212" y="761.212" width="2560" height="201.818"/>
+ </objectgroup>
+ <objectgroup id="8" name="Data">
+  <object id="28" name="Data" x="0" y="0" width="64" height="64">
+   <properties>
+    <property name="bg" value="Gray"/>
+    <property name="bottom_limit" type="int" value="200"/>
+    <property name="death_border_bottom" type="int" value="0"/>
+    <property name="horizon_line" type="int" value="600"/>
+    <property name="level_unlock" type="int" value="1"/>
+    <property name="top_limit" type="int" value="100"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
